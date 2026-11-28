@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget Planner</title>
+<meta name="description" content="A household budget planner that lives in your browser: plan the month, split needs, wants and savings, grow your goals and never miss a bill. No account, no cloud — your figures stay on this device.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="site-header">
+  <a class="brand" href="#/">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="9" fill="#14665a"/><path d="M12 25.5c2.8-1 5.2-3.6 6-7l1.2-4.6c.2-.9 1.3-1 1.7-.2l1.4 3.4c.5 1.2 1.6 2 2.9 2.1l3.5.3" stroke="#f3e9d2" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="13.5" cy="14.5" r="1.8" fill="#e8a33d"/></svg>
+    <span class="brand-name">Hearth <span class="brand-amp">&amp;</span> Ledger</span>
+  </a>
+  <nav id="main-nav" aria-label="Main">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/budget" data-route="budget">Budget builder</a>
+    <a href="#/plan" data-route="plan">50/30/20 plan</a>
+    <a href="#/goals" data-route="goals">Savings goals</a>
+    <a href="#/bills" data-route="bills">Bills &amp; reminders</a>
+  </nav>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<footer id="site-footer">
+  <p><strong>Hearth &amp; Ledger</strong> is a household budget planner that runs entirely in your browser.
+  Your figures are stored only on this device (in local storage) — no account, no cloud, nothing uploaded.</p>
+  <p class="footer-links">
+    <a href="#/">Dashboard</a> · <a href="#/budget">Budget builder</a> · <a href="#/plan">50/30/20 plan</a> ·
+    <a href="#/goals">Savings goals</a> · <a href="#/bills">Bills &amp; reminders</a>
+  </p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
